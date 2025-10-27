@@ -1,0 +1,11 @@
+{
+  "name": "gym-db-init",
+  "version": "1.0.0",
+  "description": "Database initialization for Gym Management System",
+  "main": "init.js",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^17.2.3",
+    "mongoose": "^7.5.0"
+  }
+}
